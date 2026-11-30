@@ -1,0 +1,7 @@
+website,packets,bytes,duration
+Wikipedia,120,84000,1.2
+Wikipedia,135,92000,1.5
+GitHub,240,180000,2.1
+GitHub,255,195000,2.4
+YouTube,520,630000,3.8
+YouTube,580,710000,4.2
