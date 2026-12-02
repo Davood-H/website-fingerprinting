@@ -38,9 +38,9 @@ The initial classifiers have been implemented and tested on synthetic website-vi
 
 ### Phase 2 — Network Traffic Analysis
 
-- [ ] DNS, TLS 1.3, SNI, HTTP/2 and QUIC
-- [ ] Traffic capture and packet analysis
-- [ ] Analysis of observable encrypted traffic metadata
+- [x] DNS, TLS 1.3, SNI, HTTP/2 and QUIC
+- [x] Traffic capture and packet analysis
+- [x] Analysis of observable encrypted traffic metadata
 
 ### Phase 3 — Website Fingerprinting
 
